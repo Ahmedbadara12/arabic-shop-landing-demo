@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دار العود | عطور شرقية وعود طبيعي</title>
+<meta name="description" content="دار العود: دهن عود طبيعي، مسك، وعطور شرقية بتركيبة حديثة. شحن لكل محافظات مصر، الدفع عند الاستلام، واستبدال خلال 14 يوم.">
+<meta name="theme-color" content="#1c1420">
+<meta property="og:title" content="دار العود | عطور شرقية وعود طبيعي">
+<meta property="og:description" content="عود كمبودي، دهن عود هندي، ومسك طهارة. اطلب دلوقتي والدفع عند الاستلام.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231c1420'/%3E%3Cpath d='M16 6c1 3 4 4 4 7a4 4 0 11-8 0c0-1 .3-1.7.8-2.4.6 1 1.2 1.4 2 1.4-1-2 0-4.4 1.2-6z' fill='%23d4af5f'/%3E%3Crect x='12' y='19' width='8' height='7' rx='2' fill='%23d4af5f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1c1420;
+    --ink-soft:#3a2f40;
+    --muted:#6b6170;
+    --gold:#c9a227;
+    --gold-soft:#e8d9a8;
+    --cream:#fbf7f1;
+    --paper:#ffffff;
+    --line:#e9e0d3;
+    --green:#1faf54;
+    --radius:16px;
+    --wrap:1160px;
+    --shadow:0 12px 30px rgba(28,20,32,.09);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Cairo","Segoe UI",Tahoma,sans-serif;
+    font-size:clamp(15px,.5vw + 13.8px,17px);line-height:1.8;
+    -webkit-text-size-adjust:100%;
+  }
+  h1,h2,h3{margin:0 0 .5em;line-height:1.35;font-weight:900;letter-spacing:-.3px}
+  h1{font-size:clamp(1.9rem,4.6vw,3.2rem)}
+  h2{font-size:clamp(1.45rem,2.8vw,2.2rem)}
+  h3{font-size:1.1rem;font-weight:700}
+  p{margin:0 0 1em}
+  a{color:var(--ink)}
+  .wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:20px}
+  .skip{position:absolute;inset-inline-start:-9999px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:0 0 10px 10px;z-index:99}
+  .skip:focus{inset-inline-start:12px}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:12px;border:1px solid transparent;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-gold{background:linear-gradient(135deg,#d9b64a,#b8902a);color:#241a05;box-shadow:0 10px 24px rgba(185,144,42,.32)}
+  .btn-ink{background:var(--ink);color:#fff;box-shadow:0 10px 22px rgba(28,20,32,.22)}
+  .btn-ink:hover{background:#2b2030}
+  .btn-out{background:transparent;border-color:rgba(28,20,32,.24);color:var(--ink)}
+  .btn-wa{background:var(--green);color:#fff}
+  .btn-wa:hover{background:#199748}
+  .btn-sm{padding:10px 16px;font-size:.9rem;border-radius:10px}
+
+  /* header */
+  .head{position:sticky;top:0;z-index:40;background:rgba(251,247,241,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .head .bar{display:flex;align-items:center;gap:12px;min-height:66px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:1.05rem}
+  .logo .mark{width:36px;height:36px;border-radius:11px;background:var(--ink);display:grid;place-items:center;flex:0 0 auto}
+  .logo small{display:block;font-size:.68rem;font-weight:400;color:var(--muted);letter-spacing:.6px;line-height:1.1}
+  .nav{display:none;margin-inline-start:auto}
+  .nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+  .nav a{display:block;padding:8px 14px;border-radius:9px;text-decoration:none;font-weight:600;font-size:.92rem;color:var(--ink-soft)}
+  .nav a:hover{background:#f1e9dd}
+  .head-cta{display:none;margin-inline-start:6px}
+  .burger{margin-inline-start:auto;width:42px;height:42px;border:1px solid var(--line);background:#fff;border-radius:11px;display:grid;place-items:center;cursor:pointer}
+  .burger span{width:18px;height:2px;background:var(--ink);box-shadow:0 -6px 0 var(--ink),0 6px 0 var(--ink);display:block}
+  #mnav{display:none;background:#fff;border-top:1px solid var(--line)}
+  #mnav.open{display:block}
+  #mnav ul{list-style:none;margin:0;padding:6px 20px 16px}
+  #mnav a{display:block;padding:12px 2px;text-decoration:none;border-bottom:1px solid #f2ece2;font-weight:600}
+  @media(min-width:900px){.nav,.head-cta{display:block}.burger{display:none}#mnav{display:none !important}}
+
+  /* promo */
+  .promo{background:var(--ink);color:#f6ead0;font-size:.85rem;text-align:center;padding:9px 20px}
+  .promo b{color:var(--gold-soft)}
+  .promo code{background:rgba(255,255,255,.12);padding:2px 8px;border-radius:6px;font-family:inherit;letter-spacing:1px;color:#fff}
+
+  /* hero */
+  .hero{background:
+      radial-gradient(700px 320px at 15% 0%,rgba(201,162,39,.16),transparent 65%),
+      linear-gradient(180deg,#1c1420,#241a29);
+    color:#f7f1e6;padding:clamp(40px,7vw,84px) 0 clamp(46px,7vw,90px)}
+  .hero-grid{display:grid;gap:36px;align-items:center}
+  @media(min-width:940px){.hero-grid{grid-template-columns:1.05fr .95fr;gap:44px}}
+  .tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(232,217,168,.35);color:var(--gold-soft);font-size:.8rem;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+  .hero p.lead{color:#d8cfc6;font-size:clamp(1rem,1.5vw,1.1rem);max-width:50ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}
+  .trust{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;margin:30px 0 0;padding:22px 0 0;border-top:1px solid rgba(255,255,255,.12);font-size:.86rem;color:#cfc6bd}
+  .trust li{display:flex;align-items:center;gap:7px}
+  .bottles{display:flex;gap:14px;justify-content:center;align-items:flex-end}
+  .bottle{filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
+  @media(max-width:520px){.bottles{gap:8px}.bottle:nth-child(3){display:none}}
+
+  /* products */
+  section{padding:clamp(46px,7vw,86px) 0}
+  .sec-head{max-width:58ch;margin-bottom:clamp(24px,4vw,38px)}
+  .sec-head .kicker{display:block;color:#9a7d1f;font-weight:700;font-size:.8rem;letter-spacing:1px;margin-bottom:6px}
+  .sec-head p{color:var(--muted);margin:0}
+  .grid{display:grid;gap:18px}
+  @media(min-width:620px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+  .product{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+  .product:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+  .product .art{position:relative;background:linear-gradient(160deg,#f3ece0,#e8ddcb);display:grid;place-items:center;padding:26px 0;min-height:190px}
+  .badge{position:absolute;top:12px;inset-inline-start:12px;background:var(--ink);color:#fff;font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:999px}
+  .badge.gold{background:linear-gradient(135deg,#d9b64a,#b8902a);color:#241a05}
+  .product .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .product h3{margin:0;font-size:1.05rem}
+  .product .desc{color:var(--muted);font-size:.87rem;margin:0}
+  .price{display:flex;align-items:baseline;gap:9px;margin-top:auto;padding-top:10px}
+  .price b{font-size:1.15rem;color:var(--ink)}
+  .price s{color:#a89f92;font-size:.85rem}
+  .product .actions{display:flex;gap:8px;margin-top:12px}
+  .product .actions .btn{flex:1}
+  .rating{font-size:.8rem;color:#8a7a3f;font-weight:600}
+
+  /* about */
+  .about{background:#fff;border-block:1px solid var(--line)}
+  .about-grid{display:grid;gap:32px}
+  @media(min-width:900px){.about-grid{grid-template-columns:1fr 1fr;gap:52px;align-items:center}}
+  .about p{color:#4a4150}
+  .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+  .nums div{background:var(--cream);border:1px solid var(--line);border-radius:13px;padding:14px;text-align:center}
+  .nums b{display:block;font-size:1.25rem;color:var(--ink)}
+  .nums span{font-size:.76rem;color:var(--muted)}
+  .quote{border-inline-start:3px solid var(--gold);padding-inline-start:16px;color:#4a4150;font-size:.95rem;margin:0 0 18px}
+  .quote cite{display:block;font-style:normal;color:var(--muted);font-size:.82rem;margin-top:6px}
+
+  /* contact */
+  .contact-grid{display:grid;gap:26px}
+  @media(min-width:900px){.contact-grid{grid-template-columns:1fr 1.1fr;gap:44px;align-items:start}}
+  .contact-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  .contact-list li{display:flex;gap:12px;align-items:flex-start}
+  .contact-list .ic{flex:0 0 auto;width:38px;height:38px;border-radius:11px;background:#f1e9dd;display:grid;place-items:center;color:#8a6d16}
+  .contact-list b{display:block;font-size:.95rem}
+  .contact-list span,.contact-list a{color:var(--muted);font-size:.88rem;text-decoration:none}
+  .contact-list a:hover{color:var(--ink);text-decoration:underline}
+
+  form{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,28px);box-shadow:var(--shadow)}
+  .field{margin-bottom:15px}
+  .field label{display:block;font-weight:700;font-size:.88rem;margin-bottom:6px}
+  .field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid #ddd2c1;border-radius:11px;font:inherit;font-size:.94rem;background:#fffdfa;color:var(--ink)}
+  .field textarea{min-height:96px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);outline:2px solid rgba(201,162,39,.2)}
+  .field .hint{display:block;font-size:.76rem;color:var(--muted);margin-top:4px}
+  .err{display:none;color:#b3261e;font-size:.78rem;margin-top:4px}
+  .field.invalid .err{display:block}
+  .field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#b3261e;background:#fff7f6}
+  .row2{display:grid;gap:15px}
+  @media(min-width:540px){.row2{grid-template-columns:1fr 1fr}}
+  .ok{display:none;margin-top:16px;border:1px solid #bfe6d4;background:#f1fbf6;border-radius:14px;padding:18px}
+  .ok.show{display:block}
+  .ok b{color:#0a6b45}
+  .ok p{margin:6px 0 12px;font-size:.9rem;color:#2c5f4c}
+
+  footer{background:var(--ink);color:#c8bfb6;padding:44px 0 28px;font-size:.88rem}
+  footer h4{color:#fff;font-size:.95rem;margin:0 0 10px}
+  footer a{color:#efe6d5;text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  .fgrid{display:grid;gap:24px}
+  @media(min-width:760px){.fgrid{grid-template-columns:1.5fr 1fr 1fr}}
+  .fgrid ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .demo-note{margin-top:26px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:.8rem;color:#a89f97;text-align:center}
+
+  .wa{position:fixed;inset-inline-start:16px;bottom:16px;z-index:50;display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:.88rem;padding:12px 18px;border-radius:999px;box-shadow:0 12px 26px rgba(31,175,84,.34)}
+  .wa:hover{background:#199748}
+  @media(max-width:400px){.wa span{display:none}.wa{padding:14px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important;animation:none !important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تجاوز إلى المحتوى</a>
+
+<div class="promo">خصم <b>20%</b> على أول طلب بكود <code>WELCOME20</code> — الشحن مجاني للطلبات فوق 750 جنيه</div>
+
+<header class="head">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="دار العود - الصفحة الرئيسية">
+      <span class="mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3c1 2.4 3.2 3.4 3.2 6a3.2 3.2 0 11-6.4 0c0-.8.2-1.4.6-2 .5.8 1 1.1 1.6 1.1-.8-1.6 0-3.5 1-5.1z" fill="#d4af5f"/><rect x="8" y="14" width="8" height="7" rx="2" fill="#d4af5f"/></svg>
+      </span>
+      <span>دار العود<small>عطور شرقية أصيلة</small></span>
+    </a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="#products">المنتجات</a></li>
+        <li><a href="#about">عن الدار</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-ink btn-sm head-cta" href="#products">اطلب دلوقتي</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mnav" aria-label="القائمة"><span></span></button>
+  </div>
+  <div id="mnav">
+    <ul>
+      <li><a href="#products">المنتجات</a></li>
+      <li><a href="#about">عن الدار</a></li>
+      <li><a href="#contact">تواصل معنا</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.1 6.1 20.2l1.2-6.6L2.5 9l6.6-.9z"/></svg>
+          عود طبيعي 100% · تعبئة أصلية
+        </span>
+        <h1 id="hero-title">ريحة تفضل معاك، مش بس أول ساعة</h1>
+        <p class="lead">في دار العود بنختار دهن العود والبخور من مصادر معروفة، وبنعبّيه في مصر على دفعات صغيرة عشان الرايحة توصلك طازة وثابتة. من غير خلط ولا كحول زيادة.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#products">اكتشف المنتجات</a>
+          <a class="btn btn-wa" href="https://wa.me/201002345678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5 0-2.2-.2-4.3-2.1-1.8-1.6-2.3-2.9-2.4-3.4-.1-.5.3-1.2.7-1.6.2-.2.3-.3.5-.3h.5c.2 0 .4 0 .6.4l.7 1.7c.1.2 0 .4-.1.5l-.3.4c-.1.1-.2.3-.1.5.3.6 1.6 2.2 3.1 2.6.2 0 .4 0 .5-.1l.6-.6c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.4 0 .1 0 .4-.1.7z"/></svg>
+            اسأل على واتساب
+          </a>
+        </div>
+        <ul class="trust">
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#d4af5f" stroke-width="2.2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> الدفع عند الاستلام</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#d4af5f" stroke-width="2.2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> شحن 2–4 أيام لكل المحافظات</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#d4af5f" stroke-width="2.2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> استبدال خلال 14 يوم</li>
+        </ul>
+      </div>
+
+      <div class="bottles" aria-hidden="true">
+        <svg class="bottle" width="96" height="210" viewBox="0 0 96 210">
+          <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b4a2a"/><stop offset="1" stop-color="#2e1c10"/></linearGradient></defs>
+          <rect x="38" y="8" width="20" height="18" rx="4" fill="#d4af5f"/>
+          <rect x="34" y="26" width="28" height="10" rx="3" fill="#b8902a"/>
+          <rect x="16" y="36" width="64" height="164" rx="12" fill="url(#g1)"/>
+          <rect x="26" y="66" width="44" height="88" rx="6" fill="#f6e7c4" opacity=".92"/>
+          <text x="48" y="104" text-anchor="middle" font-family="Cairo,sans-serif" font-size="13" font-weight="700" fill="#3a2a12">عود</text>
+          <text x="48" y="124" text-anchor="middle" font-family="Cairo,sans-serif" font-size="9" fill="#6b5a33">كمبودي</text>
+        </svg>
+        <svg class="bottle" width="112" height="238" viewBox="0 0 112 238">
+          <defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2e6c9"/><stop offset="1" stop-color="#cbb37d"/></linearGradient></defs>
+          <rect x="44" y="6" width="24" height="20" rx="5" fill="#3a2a12"/>
+          <rect x="40" y="26" width="32" height="9" rx="3" fill="#5b4423"/>
+          <rect x="18" y="35" width="76" height="196" rx="14" fill="url(#g2)"/>
+          <rect x="28" y="72" width="56" height="112" rx="7" fill="#241a05" opacity=".9"/>
+          <text x="56" y="118" text-anchor="middle" font-family="Cairo,sans-serif" font-size="14" font-weight="700" fill="#e8d9a8">دار العود</text>
+          <text x="56" y="140" text-anchor="middle" font-family="Cairo,sans-serif" font-size="9" fill="#c9a227">مسك طهارة</text>
+        </svg>
+        <svg class="bottle" width="96" height="210" viewBox="0 0 96 210">
+          <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a2340"/><stop offset="1" stop-color="#25101f"/></linearGradient></defs>
+          <rect x="38" y="8" width="20" height="18" rx="4" fill="#d4af5f"/>
+          <rect x="34" y="26" width="28" height="10" rx="3" fill="#b8902a"/>
+          <rect x="16" y="36" width="64" height="164" rx="12" fill="url(#g3)"/>
+          <rect x="26" y="66" width="44" height="88" rx="6" fill="#f6e7c4" opacity=".9"/>
+          <text x="48" y="104" text-anchor="middle" font-family="Cairo,sans-serif" font-size="12" font-weight="700" fill="#3a2a12">ورد</text>
+          <text x="48" y="124" text-anchor="middle" font-family="Cairo,sans-serif" font-size="9" fill="#6b5a33">الطائف</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">الأكثر طلبًا</span>
+        <h2 id="products-title">اختار الريحة اللي تناسبك</h2>
+        <p>كل منتج بنكتب لك فيه حجم العبوة ومدة الثبات التقريبية، عشان تعرف بالظبط إنت بتشتري إيه.</p>
+      </div>
+
+      <div class="grid">
+        <article class="product">
+          <div class="art">
+            <span class="badge gold">الأكثر مبيعًا</span>
+            <svg width="78" height="150" viewBox="0 0 78 150" aria-hidden="true">
+              <rect x="31" y="6" width="16" height="14" rx="3" fill="#d4af5f"/>
+              <rect x="12" y="20" width="54" height="124" rx="10" fill="#3a2416"/>
+              <rect x="21" y="46" width="36" height="66" rx="5" fill="#f6e7c4" opacity=".92"/>
+              <text x="39" y="80" text-anchor="middle" font-family="Cairo,sans-serif" font-size="11" font-weight="700" fill="#3a2a12">عود</text>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>دهن عود كمبودي</h3>
+            <p class="desc">دهن خالص من خشب العود الكمبودي، ثبات من 8 لـ 10 ساعات، مناسب للمناسبات والجُمَع.</p>
+            <span class="rating">★★★★★ <span style="color:var(--muted);font-weight:400">(128 تقييم)</span></span>
+            <div class="price"><b>1,250 ج</b><s>1,450 ج</s><span style="font-size:.78rem;color:var(--green);font-weight:700">وفّر 200 ج</span></div>
+            <div class="actions">
+              <a class="btn btn-ink btn-sm" href="https://wa.me/201002345678?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%AF%D9%87%D9%86%20%D8%B9%D9%88%D8%AF%20%D9%83%D9%85%D8%A8%D9%88%D8%AF%D9%8A%20(3%20%D9%85%D9%84)" target="_blank" rel="noopener">اطلب على واتساب</a>
+            </div>
+            <p style="font-size:.76rem;color:var(--muted);margin:6px 0 0">العبوة: 3 مل · أصل المنتج: كمبوديا</p>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="art">
+            <span class="badge">جديد</span>
+            <svg width="84" height="150" viewBox="0 0 84 150" aria-hidden="true">
+              <rect x="34" y="4" width="16" height="16" rx="4" fill="#3a2a12"/>
+              <rect x="12" y="20" width="60" height="124" rx="12" fill="#e6d7b2"/>
+              <rect x="21" y="48" width="42" height="70" rx="6" fill="#241a05" opacity=".9"/>
+              <text x="42" y="88" text-anchor="middle" font-family="Cairo,sans-serif" font-size="11" font-weight="700" fill="#e8d9a8">مسك</text>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>مسك الطهارة الأبيض</h3>
+            <p class="desc">مسك أبيض ناعم بدون كحول، مناسب للاستخدام اليومي وللأطفال، بريحة نضيفة وهادية.</p>
+            <span class="rating">★★★★☆ <span style="color:var(--muted);font-weight:400">(64 تقييم)</span></span>
+            <div class="price"><b>180 ج</b></div>
+            <div class="actions">
+              <a class="btn btn-ink btn-sm" href="https://wa.me/201002345678?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%B3%D9%83%20%D8%A7%D9%84%D8%B7%D9%87%D8%A7%D8%B1%D8%A9" target="_blank" rel="noopener">اطلب على واتساب</a>
+            </div>
+            <p style="font-size:.76rem;color:var(--muted);margin:6px 0 0">العبوة: 12 مل · بدون كحول</p>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="art">
+            <span class="badge gold">عرض</span>
+            <svg width="78" height="150" viewBox="0 0 78 150" aria-hidden="true">
+              <rect x="30" y="6" width="18" height="14" rx="3" fill="#d4af5f"/>
+              <rect x="10" y="20" width="58" height="124" rx="10" fill="#4a2340"/>
+              <rect x="19" y="46" width="40" height="66" rx="5" fill="#f6e7c4" opacity=".9"/>
+              <text x="39" y="80" text-anchor="middle" font-family="Cairo,sans-serif" font-size="11" font-weight="700" fill="#3a2a12">ورد</text>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>عطر ورد الطائف</h3>
+            <p class="desc">ورد طائفي مركّز مع لمسة عود خفيفة، عطر نسائي دافي وثابت طول اليوم.</p>
+            <span class="rating">★★★★★ <span style="color:var(--muted);font-weight:400">(92 تقييم)</span></span>
+            <div class="price"><b>640 ج</b><s>800 ج</s></div>
+            <div class="actions">
+              <a class="btn btn-ink btn-sm" href="https://wa.me/201002345678?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B7%D8%B1%20%D9%88%D8%B1%D8%AF%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81" target="_blank" rel="noopener">اطلب على واتساب</a>
+            </div>
+            <p style="font-size:.76rem;color:var(--muted);margin:6px 0 0">العبوة: 50 مل · تركيز 30%</p>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="art">
+            <svg width="110" height="130" viewBox="0 0 110 130" aria-hidden="true">
+              <rect x="18" y="34" width="74" height="78" rx="8" fill="#3a2416"/>
+              <rect x="18" y="24" width="74" height="14" rx="6" fill="#5b4423"/>
+              <circle cx="55" cy="74" r="22" fill="#d4af5f" opacity=".28"/>
+              <path d="M46 74c2 4 6 6 9 6s7-2 9-6" stroke="#e8d9a8" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>بخور معمول فاخر</h3>
+            <p class="desc">بخور معمول بدهن عود ومسك، بيتعبّى في علبة محكمة تحافظ على الرطوبة والرايحة.</p>
+            <span class="rating">★★★★☆ <span style="color:var(--muted);font-weight:400">(41 تقييم)</span></span>
+            <div class="price"><b>320 ج</b></div>
+            <div class="actions">
+              <a class="btn btn-ink btn-sm" href="https://wa.me/201002345678?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AE%D9%88%D8%B1%20%D9%85%D8%B9%D9%85%D9%88%D9%84" target="_blank" rel="noopener">اطلب على واتساب</a>
+            </div>
+            <p style="font-size:.76rem;color:var(--muted);margin:6px 0 0">الوزن: 50 جم · علبة محكمة</p>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="art">
+            <svg width="78" height="150" viewBox="0 0 78 150" aria-hidden="true">
+              <rect x="31" y="6" width="16" height="14" rx="3" fill="#d4af5f"/>
+              <rect x="12" y="20" width="54" height="124" rx="10" fill="#1f3a2a"/>
+              <rect x="21" y="46" width="36" height="66" rx="5" fill="#f6e7c4" opacity=".9"/>
+              <text x="39" y="80" text-anchor="middle" font-family="Cairo,sans-serif" font-size="10" font-weight="700" fill="#3a2a12">هندي</text>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>دهن عود هندي</h3>
+            <p class="desc">ريحة خشبية عميقة بلمسة دخانية، للرجال اللي بيحبوا العود التقيل والثابت.</p>
+            <span class="rating">★★★★★ <span style="color:var(--muted);font-weight:400">(73 تقييم)</span></span>
+            <div class="price"><b>890 ج</b></div>
+            <div class="actions">
+              <a class="btn btn-ink btn-sm" href="https://wa.me/201002345678?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%AF%D9%87%D9%86%20%D8%B9%D9%88%D8%AF%20%D9%87%D9%86%D8%AF%D9%8A" target="_blank" rel="noopener">اطلب على واتساب</a>
+            </div>
+            <p style="font-size:.76rem;color:var(--muted);margin:6px 0 0">العبوة: 3 مل · أصل المنتج: الهند</p>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="art">
+            <span class="badge gold">هدية</span>
+            <svg width="120" height="130" viewBox="0 0 120 130" aria-hidden="true">
+              <rect x="10" y="40" width="100" height="70" rx="8" fill="#241a05"/>
+              <rect x="10" y="40" width="100" height="18" rx="6" fill="#3a2a12"/>
+              <rect x="50" y="30" width="20" height="80" fill="#d4af5f"/>
+              <path d="M60 30c-8-14-24-10-24 0 0 6 10 8 24 0zm0 0c8-14 24-10 24 0 0 6-10 8-24 0z" fill="#e8d9a8"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>مجموعة الهدايا (3 قطع)</h3>
+            <p class="desc">دهن عود 3 مل + مسك 12 مل + بخور 20 جم، في علبة هدية مغلّفة جاهزة للإهداء.</p>
+            <span class="rating">★★★★★ <span style="color:var(--muted);font-weight:400">(36 تقييم)</span></span>
+            <div class="price"><b>1,190 ج</b><s>1,480 ج</s></div>
+            <div class="actions">
+              <a class="btn btn-ink btn-sm" href="https://wa.me/201002345678?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A7" target="_blank" rel="noopener">اطلب على واتساب</a>
+            </div>
+            <p style="font-size:.76rem;color:var(--muted);margin:6px 0 0">3 قطع · تغليف هدية مجاني</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div>
+        <span class="kicker" style="display:block;color:#9a7d1f;font-weight:700;font-size:.8rem;letter-spacing:1px;margin-bottom:6px">عن الدار</span>
+        <h2 id="about-title">بدأنا بعلبة عود واحدة</h2>
+        <p>دار العود بدأت سنة 2019 من ورشة صغيرة في القاهرة، لما قررنا نبيع العود اللي بنستخدمه في بيتنا بدل ما نشتريه بأسعار مبالغ فيها من وسطاء. النهارده بنجيب الخشب من مصادر معروفة في كمبوديا والهند، وبنعبّيه هنا على دفعات صغيرة عشان الرايحة توصل طازة.</p>
+        <blockquote class="quote">
+          "أول طلب جالي من حد شاف العلبة على ترابيزة قهوة، ومن يومها بقينا بنبيع لكل المحافظات."
+          <cite>— مؤسس دار العود</cite>
+        </blockquote>
+        <div class="nums">
+          <div><b>+4,300</b><span>طلب اتشحن</span></div>
+          <div><b>4.8/5</b><span>تقييم العملاء</span></div>
+          <div><b>6</b><span>سنين في السوق</span></div>
+        </div>
+      </div>
+      <div style="background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:24px">
+        <h3>ليه تشتري من دار العود؟</h3>
+        <ul style="list-style:none;margin:0;padding:0;display:grid;gap:14px">
+          <li style="display:flex;gap:10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9a7d1f" stroke-width="2.2" aria-hidden="true" style="flex:0 0 auto;margin-top:4px"><path d="M20 6L9 17l-5-5"/></svg><span><b>عينات قبل الشراء:</b> تقدر تطلب عينة 0.5 مل من أي دهن عود بـ 90 جنيه قبل ما تشتري العبوة الكبيرة.</span></li>
+          <li style="display:flex;gap:10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9a7d1f" stroke-width="2.2" aria-hidden="true" style="flex:0 0 auto;margin-top:4px"><path d="M20 6L9 17l-5-5"/></svg><span><b>دفع عند الاستلام:</b> تفتح الشنطة وتشوف المنتج قبل ما تدفع للمندوب.</span></li>
+          <li style="display:flex;gap:10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9a7d1f" stroke-width="2.2" aria-hidden="true" style="flex:0 0 auto;margin-top:4px"><path d="M20 6L9 17l-5-5"/></svg><span><b>استبدال 14 يوم:</b> لو الريحة مش مناسبة، بنستبدلها بمنتج تاني أو نرجّع فلوسك.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">تواصل</span>
+        <h2 id="contact-title">عايز تسأل قبل ما تطلب؟</h2>
+        <p>ابعت لنا سؤالك وهنرد عليك في نفس اليوم. أو كلّمنا على واتساب لو مستعجل.</p>
+      </div>
+      <div class="contact-grid">
+        <ul class="contact-list">
+          <li>
+            <span class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 011.1 4.2 2 2 0 013.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L7.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg></span>
+            <div><b>واتساب</b><a href="https://wa.me/201002345678" target="_blank" rel="noopener">0100 234 5678</a></div>
+          </li>
+          <li>
+            <span class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 7l10 7 10-7"/></svg></span>
+            <div><b>الإيميل</b><a href="mailto:orders@dar-aloud.example">orders@dar-aloud.example</a></div>
+          </li>
+          <li>
+            <span class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div><b>مواعيد الرد</b><span>السبت – الخميس، من 10 ص إلى 8 م</span></div>
+          </li>
+          <li>
+            <span class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><b>المخزن</b><span>شارع الجيش، العتبة، القاهرة (استلام بالحجز فقط)</span></div>
+          </li>
+        </ul>
+
+        <form id="contact-form" novalidate>
+          <h3 style="margin-bottom:14px">ابعت لنا رسالة</h3>
+          <div class="row2">
+            <div class="field">
+              <label for="cname">الاسم *</label>
+              <input id="cname" name="cname" type="text" autocomplete="name" required aria-describedby="cname-err">
+              <span class="err" id="cname-err">اكتب اسمك.</span>
+            </div>
+            <div class="field">
+              <label for="cphone">رقم الموبايل *</label>
+              <input id="cphone" name="cphone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" required aria-describedby="cphone-err">
+              <span class="err" id="cphone-err">رقم غير صحيح، اكتب 11 رقم يبدأ بـ 010 أو 011 أو 012 أو 015.</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="topic">موضوع الرسالة *</label>
+            <select id="topic" name="topic" required aria-describedby="topic-err">
+              <option value="">اختار الموضوع</option>
+              <option>استفسار عن منتج</option>
+              <option>طلب عينة</option>
+              <option>متابعة طلب موجود</option>
+              <option>طلب بالجملة</option>
+            </select>
+            <span class="err" id="topic-err">اختار موضوع الرسالة.</span>
+          </div>
+          <div class="field">
+            <label for="msg">رسالتك *</label>
+            <textarea id="msg" name="msg" required aria-describedby="msg-err" placeholder="مثال: عايز أعرف الفرق بين العود الكمبودي والهندي، وأي واحد أنسب للاستخدام اليومي؟"></textarea>
+            <span class="hint">10 حروف على الأقل.</span>
+            <span class="err" id="msg-err">اكتب رسالتك (10 حروف على الأقل).</span>
+          </div>
+          <button class="btn btn-ink" type="submit">إرسال الرسالة</button>
+          <p style="font-size:.76rem;color:var(--muted);margin:10px 0 0">بياناتك بتستخدم للرد على رسالتك بس.</p>
+
+          <div class="ok" id="ok" role="status" aria-live="polite" tabindex="-1">
+            <b>وصلتنا رسالتك</b>
+            <p>شكرًا <span id="ok-name">—</span>، هنرد عليك على <span id="ok-phone">—</span> في نفس يوم العمل. لو مستعجل، ابعت نفس الرسالة على واتساب.</p>
+            <a class="btn btn-wa btn-sm" id="ok-wa" href="https://wa.me/201002345678" target="_blank" rel="noopener">ابعتها على واتساب</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>دار العود</h4>
+        <p style="margin:0;max-width:36ch">عطور شرقية وعود طبيعي، بنختار الخشب وبنعبّي في مصر على دفعات صغيرة.</p>
+      </div>
+      <div>
+        <h4>المنتجات</h4>
+        <ul>
+          <li><a href="#products">دهن عود كمبودي</a></li>
+          <li><a href="#products">مسك الطهارة</a></li>
+          <li><a href="#products">بخور معمول</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>خدمة العملاء</h4>
+        <ul>
+          <li><a href="https://wa.me/201002345678" target="_blank" rel="noopener">واتساب</a></li>
+          <li><a href="mailto:orders@dar-aloud.example">orders@dar-aloud.example</a></li>
+          <li>سياسة الاستبدال: 14 يوم</li>
+        </ul>
+      </div>
+    </div>
+    <p class="demo-note">هذا الموقع نموذج تجريبي (ديمو) من تصميم وتطوير أحمد بدر — ليس متجرًا حقيقيًا، والأسعار والأرقام للعرض فقط. <span id="year"></span></p>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/201002345678?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%85%D9%86%D8%AA%D8%AC" target="_blank" rel="noopener" aria-label="تواصل على واتساب">
+  <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5 0-2.2-.2-4.3-2.1-1.8-1.6-2.3-2.9-2.4-3.4-.1-.5.3-1.2.7-1.6.2-.2.3-.3.5-.3h.5c.2 0 .4 0 .6.4l.7 1.7c.1.2 0 .4-.1.5l-.3.4c-.1.1-.2.3-.1.5.3.6 1.6 2.2 3.1 2.6.2 0 .4 0 .5-.1l.6-.6c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.4 0 .1 0 .4-.1.7z"/></svg>
+  <span>واتساب</span>
+</a>
+
+<script>
+(function () {
+  "use strict";
+  var y = document.getElementById("year");
+  if (y) y.textContent = "© " + new Date().getFullYear();
+
+  var burger = document.getElementById("burger");
+  var mnav = document.getElementById("mnav");
+  if (burger && mnav) {
+    burger.addEventListener("click", function () {
+      var open = mnav.classList.toggle("open");
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    mnav.addEventListener("click", function (e) {
+      if (e.target.tagName === "A") {
+        mnav.classList.remove("open");
+        burger.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
+  var form = document.getElementById("contact-form");
+  var ok = document.getElementById("ok");
+  var phoneRe = /^01[0125][0-9]{8}$/;
+
+  function bad(id, isBad) {
+    var el = document.getElementById(id);
+    el.closest(".field").classList.toggle("invalid", isBad);
+    el.setAttribute("aria-invalid", isBad ? "true" : "false");
+    return !isBad;
+  }
+  function vName() { return bad("cname", document.getElementById("cname").value.trim().length < 2); }
+  function vPhone() { return bad("cphone", !phoneRe.test(document.getElementById("cphone").value.replace(/[\s-]/g, ""))); }
+  function vTopic() { return bad("topic", !document.getElementById("topic").value); }
+  function vMsg() { return bad("msg", document.getElementById("msg").value.trim().length < 10); }
+
+  ["cname", "cphone", "topic", "msg"].forEach(function (id) {
+    document.getElementById(id).addEventListener("blur", function () {
+      if (id === "cname") vName();
+      if (id === "cphone") vPhone();
+      if (id === "topic") vTopic();
+      if (id === "msg") vMsg();
+    });
+  });
+
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var okAll = [vName(), vPhone(), vTopic(), vMsg()].every(Boolean);
+      if (!okAll) {
+        var f = form.querySelector(".field.invalid input, .field.invalid select, .field.invalid textarea");
+        if (f) f.focus();
+        return;
+      }
+      var name = document.getElementById("cname").value.trim();
+      var phone = document.getElementById("cphone").value.trim();
+      var topic = document.getElementById("topic").value;
+      var msg = document.getElementById("msg").value.trim();
+
+      document.getElementById("ok-name").textContent = name.split(" ")[0];
+      document.getElementById("ok-phone").textContent = phone;
+      document.getElementById("ok-wa").href = "https://wa.me/201002345678?text=" + encodeURIComponent(
+        "الموضوع: " + topic + "\nالاسم: " + name + "\nالموبايل: " + phone + "\n\n" + msg
+      );
+
+      ok.classList.add("show");
+      form.querySelector("h3").style.display = "none";
+      ok.focus();
+      ok.scrollIntoView({ block: "center" });
+    });
+  }
+})();
+</script>
+</body>
+  </html>
